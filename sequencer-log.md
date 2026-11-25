@@ -8,3 +8,4 @@
 - [2026-11-14 18:32 UTC] Sequencer Uptime: 99.91% | Drift: 0s
 - [2026-11-15 19:10 UTC] Sequencer Uptime: 99.93% | Drift: 0s
 - [2026-11-22 20:01 UTC] Sequencer Uptime: 99.94% | Drift: 0s
+- [2026-11-25 22:01 UTC] Sequencer Uptime: 99.92% | Drift: 0s
